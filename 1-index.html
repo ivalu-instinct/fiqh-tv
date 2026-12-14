@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فقه البرمجة TV</title>
+<meta name="description" content="أرشيف قابل للتصفح لفيديوهات قناة فقه البرمجة: بحث، فلاتر، ترتيب، وقائمة شاهد لاحقًا.">
+<meta name="theme-color" content="#0e1014">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAMv0lEQVRoBdXBCXBc9X0H8O/v//+/3be72kO3bFn2yjaWDT64gsGAC50QbBOgQDFugDROCZSGQoGYEDLtDEPDUKZJOJLYzYS2aTg6EzxAOBNCwaq5j2AwOBwWGGTJl7Q6dve9fe/9f7/KZmAckGBtQ2f286F8Po9aplDjFGqcQo1TqHEKNU6hxinUOIUap1DjFGqcQo0z+IIpBQh2I4hABJ8vgy+SCIoeE3YTgWMo5pAIPkcGXwwiRFYySfPzK7uyKRWEkk7q7ldGrr9jSyqhmQWfE4MDRgQCWLA3RVT27clHZr5yUhPKEQTIOvc+OVAJOZ3UDChFwiI4UAoHgAhGUxBKucJE+BgRWbqwAb6tFCMEXHrfe/CZgZSrLQuAYjligdGEA6OwX4hgNIWRbC8EHS3xI2dlKiET4QNECCKe1BhfvCCDgLUiJPXzfyxu2ebHY0oEBJywoMFo2jUcAtCasL8U9hERjKYwkp3DYUPa+cfz80//9LDTFjUWPasVYQ9FVPZ50SGZplbXhkwAiB5+bjBiUQQi+CFfu3LaupsWnPflVmYMjoQAtCbsO4OqEUEr8gMe9KJpLe4Vf9mxcmlrrtmBoVEvUkTYi4gsXdgABREYh7xC+MSG4WRcMwsAAoZL4eyDc7d+d9Ylb5ZW39d3z/pdw6UwmzJak7WCqhlUhwhhJAUvmtriXnF2x8olrbnWGEpRZSSMtydSrhYR7EGEIOLJjfHF87PwLca4+tmXCu/0eemUYRYiiKA+7UCjMhh0dbo3XXXQxadPXn1f3z3rd42UwnTSEKFKOpfL4bMQwVppyDiXnTXl5ktmnHhsg0uCkJEyKsKj3QP//vC2oVKkFQmgFY2W7VeObDhnWav1LQHK1avX9r3w5mjS1SIgAgt2DUf5XHzy5AQM2VLU3OQsWdx0yhENlUA293kiqJLO5XKoApG657pDTl3W6oJhBUlTGAxvf2jHqjU9P7uvb2A4dGNKBGMUkVex31neMfugFFfYOOQV7bW/3OJVWCl8wGjasLl41//seP710ZRRM9sTlNTwbGODs3RJa4rogacHknEtgs9k8FkIsIK4g2ydxnAIxub+yu2/2762e9f7O/1ETNXXGRFhwRgiBBFPboovnp+BbzHG1c++VOjp99JJwyzYQwTZlGGRx14q/P7FwXnT684/qe2M4xsySaXLUVPGiKBKClUggAVhJIipm9ZuO+LCF6+/c8uIF7XUxxJxZVlY8AFFVPLtokOyDa1xGzIBIHr4uUJkhQh7sywiyKZMYzb2xvvlC/71j8d8++XuDUW4qhIwQKiOQXWIoBQQ8t8sbZk1xf3Fg/3rNw6XfZtOGk2wLPiI0LKFDVAQgXHIK4RPbBhKxDWzYC8EaE2hlcHRMJs0l/zFlJVLWudMS8BnYwhVM6iOZRAIdSZtZdkJjcuObXjs+cKa+/q7XxliQV1CAyBCEHF7U/z4+Rn4FmPi+tmXCu/0e+mkYRZ8iAArGBoOc3XmGye3XXjqpNlddQgZISNtwgiAoDo6l8vhsyiFyMr/bhhpdM2szhQgkW9nTk8t//OWRbMzA6P2/R0VImhFI+VoyVENZy9ttb4lQLl69dq+F94YTbpaBB8ggAWJmDr3pNZb/n7GilPbmtLaelYltF+S1Xf13ry2VwAiVEPncjlUQSvqGwju7t757GujHQ3xafkULIdelJ+aPOuUtuHBqHvDUF3SlH276pwpXTOSXGHjkFe01/5yi1dhpfARRfADvu2qrgvP76iPq7AU6YRRjDsf2XHxTW/dvW6nZRhNIqiGQXVEkIzrlKvXvzr01MahU45uunJ5+8EHp1GKoG1TxoggCLm9yT1+XhY+Y0xcP/NSoaffSycNs+BDAiiixrTBSAhFTtJ5ZN3Aj37d+/wbo0lXN2UdyyKCKhlUjUUgyCSNAPc9ufPRFwbPObHlkjMmT1uQBUAK5YpdclRDfWvcFkMCoOiR5wqRFSJ8DIvEDCHtPLV+8Me/7n385YJjVFPWYZbICvaFwT6yLABydQ6z3PZw/9runatWTB0YibQiESxb2ACICIwhrxCu2zCUjGtmwV5E4Bh6pcf7twe23fXYdhBydY4AkRXsO8rn89hfRlMQctGz2ZSJWHIps+7mBfVZHQVi6swTzxSWX/t6OmmYBX+KCGEoXmCzKUNElgX7S+EARFa0pvq0oxSVfHviYfX1bQlYMlrB6AefGYysEOGTROA4lKtzWGBZcAAon8/jgBEhiqS9Od6Sc6JIQGPw9lbPC1gR9hsRRPDpKJ/P4/NAhEookWUCASJAIqaJsN+IEFkxmkTwKQwmpghEBIBlDD6dCOIOuTGDDwmLYDelSHaDUiQsgvEpRYTdmAWEIORcnTNciowmTEzncjmMhwhln0u+9QImIqMJVRCBCEQggg8IUPYZAkVU8q1SpIkwntGyLVesF7AxVAnlqNnZ7jWHv/FuacPmUiKuRTAuncvl8AlE8Cr8ZwtyJxyWO3pO1g/sjqHQaMI+EkATDp1Z5xjyA144O1OucLliNRH2IMBoApFX4SvP6ThtUfMZxzdveq80XIrCSGDlkecGyxVWChNRGI8iqoS8dGH9qnM6Vq3o6Gh2R8vWaMIeivARIhhNWhMRPsYx5FXs3M7U/WsOn9uZOO3Yprt/cujkxlglZFIEQCsCMDAcRpEQobMt0d4U62yLpxOmEnI6qbcXgqktrmXBxAzGY1nSCXPDne//03+8qxVdt7Iz5qj/fnx7Y8axLIEVN6asQBEiK4XRiIB0ymiFMSIgAjOGipEIrAWYg1CYGRFHVggEEa1puBi5Mb3miq77n9r14LMDl9761pe60qNl+4e3i51t7kM3zEvPSWEo+uY1rz3w9EAmZSwLPkFhAkbTwEg4tcX97oqO887raMqYaa3u4z9e8Nsb53e2JfyAHU1hJNmU+ZcLp19z7rS4ochKEAozLEMR/uGsjkkNsaFiiEi0ppGyBUCEMUQ0UormT09df0Hn8hXtLfVOEMod3z/4N/955OM/P/zkLzUsmpt9d1vl6xe93N9TuuCUSSyYiMJ4tKLRcrRySdv6NYf/7ZntGAmHitH3vjYt35GYc0h6zRUHhRaWpRLy6ssPuvCi/Hcun3H9t6YPjkRnHNf0q2vmDBXDs09svuaarmMOyewaicDQCiXfgkGAUih60d+d3v7YTw8/f0kLCsGOQrBsYeMRs1K33LqZi+E3l7amE3reQamLTpucSZnGjEnElWXBeBQ+gQh+wFNb3au/NvXqn2z+6qpXRweD/CT3xrvem3/+8ytWbZw7M3X1X03dPhh+9eim5mzs9JUvdj+8/dRjGhrT5vTjmhaf3HzCgvrfrB8Ie4rT2tyyzwhYKSp5DBalyKvw7Kmpy8+ecumNb575/desx5mkObKrrndnsOb+vrd6K707gw1vl7pfHBoZjTa961kWRZgI5fN5/ClF8AKe2Z7svnVBqRQRUSKmwojf7PViRlUinj7JTWXM5nfK09pcFryyudiSc5pyzlEX/yFX5/z2xrlByFt3BdMnu5WQdxTCrtnpi67b9PZW/7GfHbbssg1Pbhw+fn7ugR/OGy0EWqukq0qe9Svc2BKDECC9W/2RkvUDDq201jteYE++aqNWhPEYfAIL3JjavLV8y919Xz+p5baH+vt2BT+8dMbcrjSIIIJIrC8z5mQefXzn61vKl/31VATc2+sHoTz9+sirPeWjj2mor4/DSjKJ+lwMpEBU8hkRQZBw9as9pdvu6T9zceNNa3v9gH/w7RmpgNkTIgEwZXICikCACOJ606sjmBjl83mMRwRewHFHlX3rGOpsS9QltFexdQlTCaxSBKKefq/k2Zntica0M6sj0dPvLT+x+bh5uXP/eVPMKIJEVkiRo2nrrooX8PRJifd2+H7AAPzAxhxd9m3coc5JiURMA4I9RCDYQ6AUglDe2+ljApTP5zEBpYhZtCIRVEL2Q27OOOtuPvQXD/b/4I4tuTrjaGU0FT2biKt7r5u74OgchL71vY23/377U7ce9s62yjdu2JROasuIGVKKKgHHHUWEMUoRs2hFLOIHLIJxCaAIcUdhAjqXy2ECIhgjAgEco2KGtKYZ7ckX3hjdsr2ScjUELHBjKrJy7/pd+Uz8v+7t+9XvtjWknc62xOY+/5WeYtLVjlEKu8WMwodEMEYEY2KGHKMcQ44hx5BjyDHkGHIMxYxyNAkmRPl8HtUhQmSl5FnHqKSrRPARIoSR+AFrRUlXMaPoWaWQcjW+YAZVE4FWVJ92RIQFexOBYyjmGADMQoRsnQHALPiCGewjy4LxiEBE8CFmwf8LhRqnUOMUapxCjVOocQo1TqHGKdQ4hRqnUOMUapxCjfs/ruwsZdQKA1IAAAAASUVORK5CYII=">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap">
+<style>
+/* ============ tokens ============ */
+:root{
+  --accent:#e8bb56; --accent-ink:#16181d; --accent-soft:rgba(232,187,86,.14);
+  --bg:#0e1014; --bg-2:#12151a; --surface:#171b21; --surface-2:#1e232b;
+  --line:#262c35; --line-soft:#1e232a;
+  --ink:#f2f4f7; --ink-2:#b9c1cd; --ink-3:#8b95a3;
+  --shadow:0 10px 30px rgba(0,0,0,.38); --shadow-sm:0 3px 12px rgba(0,0,0,.28);
+  --radius:16px; --radius-sm:11px; --radius-pill:999px;
+  --maxw:1440px; --header-h:132px;
+  --font:"Cairo","IBM Plex Sans Arabic","Segoe UI",Tahoma,"Noto Sans Arabic",system-ui,sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+html[data-theme="light"]{
+  --accent:#a9761a; --accent-ink:#ffffff; --accent-soft:rgba(169,118,26,.12);
+  --bg:#f6f4ef; --bg-2:#efece5; --surface:#ffffff; --surface-2:#f3f1ea;
+  --line:#e2ded3; --line-soft:#eae6dc;
+  --ink:#14161a; --ink-2:#4b5361; --ink-3:#77808e;
+  --shadow:0 10px 30px rgba(30,26,16,.12); --shadow-sm:0 3px 12px rgba(30,26,16,.09);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink); font-family:var(--font);
+  font-size:15px; line-height:1.65; letter-spacing:0;
+  transition:background-color .25s var(--ease), color .25s var(--ease);
+}
+body::before{
+  content:""; position:fixed; inset:0 0 auto 0; height:340px; z-index:0; pointer-events:none;
+  background:radial-gradient(120% 100% at 80% 0%, var(--accent-soft), transparent 62%);
+}
+img{max-width:100%; display:block}
+a{color:inherit; text-decoration:none}
+button{font:inherit; color:inherit; cursor:pointer}
+:focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radius:8px}
+.wrap{width:100%; max-width:var(--maxw); margin:0 auto; padding:0 20px}
+.sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+
+/* ============ header ============ */
+.site-header{
+  position:fixed; top:0; right:0; left:0; z-index:50;
+  background:color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter:blur(14px) saturate(140%);
+  border-bottom:1px solid var(--line);
+}
+.header-top{display:flex; align-items:center; gap:14px; padding:12px 0 10px}
+.brand{display:flex; align-items:center; gap:11px; min-width:0}
+.brand-logo{
+  width:44px; height:44px; border-radius:50%; object-fit:cover; flex:0 0 auto;
+  border:1px solid var(--line); background:#202020;
+}
+.brand-text{display:flex; flex-direction:column; min-width:0; line-height:1.25}
+.brand-name{font-size:17px; font-weight:700; letter-spacing:.2px}
+.brand-meta{display:flex; align-items:center; gap:6px; font-size:12px; color:var(--ink-3); white-space:nowrap}
+.brand-handle{color:var(--accent); font-weight:600}
+.dot{opacity:.5}
+.header-actions{display:flex; align-items:center; gap:8px; margin-inline-start:auto}
+.icon-btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:7px;
+  height:40px; padding:0 13px; border-radius:var(--radius-pill);
+  background:var(--surface); border:1px solid var(--line); color:var(--ink-2);
+  font-size:13px; font-weight:600; transition:background-color .18s, border-color .18s, color .18s, transform .18s;
+}
+.icon-btn:hover{background:var(--surface-2); color:var(--ink); border-color:var(--accent)}
+.icon-btn svg{width:18px; height:18px; flex:0 0 auto}
+.icon-btn.is-on{background:var(--accent); border-color:var(--accent); color:var(--accent-ink)}
+.count{
+  display:inline-flex; align-items:center; justify-content:center; min-width:20px; height:20px;
+  padding:0 6px; border-radius:var(--radius-pill); background:var(--accent); color:var(--accent-ink);
+  font-size:11px; font-weight:800; font-variant-numeric:tabular-nums;
+}
+.icon-btn.is-on .count{background:var(--accent-ink); color:var(--accent)}
+.btn-ghost{background:transparent}
+.yt-btn{background:var(--accent); border-color:var(--accent); color:var(--accent-ink); font-weight:700}
+.yt-btn:hover{background:var(--accent); color:var(--accent-ink); filter:brightness(1.06)}
+.label-long{display:inline}
+
+/* toolbar row */
+.toolbar{display:flex; align-items:center; gap:10px; padding:0 0 11px; flex-wrap:wrap}
+.search{position:relative; flex:1 1 260px; min-width:200px; max-width:520px}
+.search svg{
+  position:absolute; top:50%; transform:translateY(-50%); inset-inline-start:13px;
+  width:17px; height:17px; color:var(--ink-3); pointer-events:none;
+}
+.search input{
+  width:100%; height:42px; padding:0 40px 0 40px; border-radius:var(--radius-pill);
+  background:var(--surface); border:1px solid var(--line); color:var(--ink);
+  font:inherit; font-size:14px; transition:border-color .18s, box-shadow .18s;
+}
+html[dir="rtl"] .search input{padding:0 40px 0 40px}
+.search input::placeholder{color:var(--ink-3)}
+.search input:focus{outline:none; border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft)}
+.search-clear{
+  position:absolute; top:50%; transform:translateY(-50%); inset-inline-end:7px;
+  width:28px; height:28px; display:none; align-items:center; justify-content:center;
+  border:0; border-radius:50%; background:var(--surface-2); color:var(--ink-2); padding:0;
+}
+.search-clear:hover{color:var(--ink); background:var(--line)}
+.search.has-value .search-clear{display:inline-flex}
+.search-clear svg{position:static; width:14px; height:14px; transform:none}
+.kbd{
+  position:absolute; top:50%; transform:translateY(-50%); inset-inline-end:44px;
+  border:1px solid var(--line); border-radius:6px; padding:0 6px; height:22px;
+  display:inline-flex; align-items:center; font-size:11px; color:var(--ink-3); background:var(--bg-2);
+}
+.search.has-value .kbd{display:none}
+.select-wrap{position:relative; display:inline-flex; align-items:center}
+.select-wrap svg{position:absolute; inset-inline-end:11px; width:14px; height:14px; color:var(--ink-3); pointer-events:none}
+select{
+  appearance:none; height:42px; padding:0 34px 0 14px; border-radius:var(--radius-pill);
+  background:var(--surface); border:1px solid var(--line); color:var(--ink); font:inherit; font-size:13.5px; font-weight:600;
+}
+html[dir="rtl"] select{padding:0 14px 0 34px}
+select:hover{border-color:var(--accent)}
+.btn-primary{
+  height:42px; padding:0 16px; border-radius:var(--radius-pill); border:1px solid var(--line);
+  background:var(--surface); color:var(--ink); font-size:13.5px; font-weight:700;
+  display:inline-flex; align-items:center; gap:8px; transition:background-color .18s, border-color .18s, transform .18s;
+}
+.btn-primary svg{width:17px; height:17px}
+.btn-primary:hover{border-color:var(--accent); background:var(--surface-2)}
+.btn-primary:active{transform:scale(.97)}
+
+/* chips */
+.chips{display:flex; gap:8px; overflow-x:auto; padding:0 0 10px; scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex:0 0 auto; height:34px; padding:0 14px; border-radius:var(--radius-pill);
+  border:1px solid var(--line); background:transparent; color:var(--ink-2);
+  font-size:13px; font-weight:600; transition:all .18s var(--ease); white-space:nowrap;
+}
+.chip:hover{color:var(--ink); border-color:var(--ink-3)}
+.chip[aria-pressed="true"]{background:var(--accent); border-color:var(--accent); color:var(--accent-ink)}
+.chip .n{opacity:.62; font-size:11.5px; margin-inline-start:6px; font-variant-numeric:tabular-nums}
+
+/* ============ main ============ */
+main.wrap{padding-top:var(--header-h); padding-bottom:40px; position:relative; z-index:1}
+.section-head{display:flex; align-items:baseline; gap:10px; padding:18px 0 14px; flex-wrap:wrap}
+.section-title{font-size:19px; font-weight:700; margin:0}
+.section-sub{font-size:13px; color:var(--ink-3); font-variant-numeric:tabular-nums}
+
+/* grid */
+.grid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:22px 18px}
+.card{
+  display:flex; flex-direction:column; gap:10px; border-radius:var(--radius);
+  transition:transform .22s var(--ease);
+}
+.card:hover{transform:translateY(-3px)}
+.thumb{
+  position:relative; aspect-ratio:16/9; width:100%; border-radius:var(--radius-sm);
+  overflow:hidden; background:var(--surface-2); border:1px solid var(--line-soft);
+}
+.thumb img{width:100%; height:100%; object-fit:cover; display:block}
+.thumb::after{
+  content:""; position:absolute; inset:0; background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.55));
+  opacity:0; transition:opacity .22s var(--ease);
+}
+.card:hover .thumb::after{opacity:1}
+.play-badge{
+  position:absolute; inset:0; margin:auto; width:46px; height:46px; border-radius:50%;
+  background:rgba(232,187,86,.94); color:#16181d; display:grid; place-items:center;
+  opacity:0; transform:scale(.85); transition:opacity .22s var(--ease), transform .22s var(--ease); z-index:2;
+}
+.play-badge svg{width:20px; height:20px; margin-inline-start:-2px}
+.card:hover .play-badge{opacity:1; transform:scale(1)}
+.dur{
+  position:absolute; inset-block-end:7px; inset-inline-start:7px; z-index:2;
+  background:rgba(8,10,13,.86); color:#fff; font-size:11.5px; font-weight:700;
+  padding:1px 7px; border-radius:6px; font-variant-numeric:tabular-nums; letter-spacing:.3px;
+  direction:ltr;
+}
+.card-body{display:flex; flex-direction:column; gap:6px; padding:0 2px}
+.card-title{
+  margin:0; font-size:14.5px; font-weight:700; line-height:1.5;
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  min-height:2.9em;
+}
+.card-meta{font-size:12.5px; color:var(--ink-3); display:flex; gap:6px; align-items:center; font-variant-numeric:tabular-nums}
+.card-tags{display:flex; gap:5px; flex-wrap:wrap; margin-top:1px}
+.tag{
+  font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px;
+  background:var(--surface-2); color:var(--ink-2); border:1px solid var(--line-soft);
+}
+
+/* empty state */
+.empty{
+  grid-column:1/-1; display:flex; flex-direction:column; align-items:center; gap:12px;
+  padding:64px 20px; text-align:center; border:1px dashed var(--line); border-radius:var(--radius);
+  background:var(--bg-2); color:var(--ink-2);
+}
+.empty svg{width:40px; height:40px; color:var(--ink-3)}
+.empty h3{margin:0; font-size:17px; color:var(--ink)}
+.empty p{margin:0; font-size:13.5px; max-width:44ch; color:var(--ink-3)}
+.empty .btn-primary{margin-top:4px}
+
+/* ============ watch page ============ */
+.watch{max-width:1100px; margin:0 auto}
+.watch-top{display:flex; align-items:center; gap:10px; padding:16px 0 14px; flex-wrap:wrap}
+.back-btn{
+  display:inline-flex; align-items:center; gap:7px; height:38px; padding:0 14px;
+  border-radius:var(--radius-pill); border:1px solid var(--line); background:var(--surface);
+  color:var(--ink-2); font-size:13px; font-weight:600;
+}
+.back-btn:hover{color:var(--ink); border-color:var(--accent)}
+.back-btn svg{width:16px; height:16px}
+.player{
+  position:relative; width:100%; aspect-ratio:16/9; border-radius:var(--radius); overflow:hidden;
+  background:#000; border:1px solid var(--line); box-shadow:var(--shadow);
+}
+.player iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.watch-info{padding:18px 2px 6px}
+.watch-title{margin:0 0 8px; font-size:23px; line-height:1.45; font-weight:700}
+.watch-meta{display:flex; gap:14px; flex-wrap:wrap; color:var(--ink-3); font-size:13.5px; font-variant-numeric:tabular-nums}
+.watch-meta b{color:var(--ink-2); font-weight:600}
+.watch-actions{display:flex; gap:8px; flex-wrap:wrap; padding:16px 0 22px; border-bottom:1px solid var(--line-soft)}
+.watch-actions .btn-primary{height:40px}
+.watch-actions .btn-primary.is-on{background:var(--accent); border-color:var(--accent); color:var(--accent-ink)}
+.related-head{display:flex; align-items:baseline; gap:10px; padding:24px 0 14px}
+.toast{
+  position:fixed; inset-block-end:22px; inset-inline-start:50%; transform:translate(-50%,20px);
+  background:var(--surface-2); color:var(--ink); border:1px solid var(--accent);
+  padding:9px 16px; border-radius:var(--radius-pill); font-size:13px; font-weight:600;
+  box-shadow:var(--shadow); opacity:0; pointer-events:none; transition:opacity .2s, transform .2s; z-index:80;
+}
+.toast.show{opacity:1; transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{
+  margin-top:44px; padding:26px 0 34px; border-top:1px solid var(--line);
+  color:var(--ink-3); font-size:12.5px; line-height:1.8;
+}
+.site-footer p{margin:0 0 6px; max-width:80ch}
+.site-footer a{color:var(--ink-2); border-bottom:1px dotted var(--line)}
+.site-footer a:hover{color:var(--accent)}
+.noscript{padding:18px; border:1px solid var(--line); border-radius:var(--radius); background:var(--surface)}
+.noscript ul{columns:2; gap:24px; padding-inline-start:18px; font-size:13px}
+.noscript li{margin-bottom:6px}
+
+/* ============ responsive ============ */
+@media (max-width:1180px){
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  :root{--header-h:150px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 14px}
+  .watch-title{font-size:20px}
+}
+@media (max-width:640px){
+  :root{--header-h:172px}
+  .wrap{padding:0 14px}
+  .header-top{gap:9px; padding:9px 0 7px}
+  .brand-logo{width:36px; height:36px}
+  .brand-name{font-size:15px}
+  .brand-meta{font-size:10.5px}
+  .icon-btn{height:36px; padding:0 9px; font-size:12.5px}
+  .icon-btn .label-long{display:none}
+  .header-actions{gap:5px}
+  .yt-btn{padding:0 10px}
+  .toolbar{gap:6px; padding-bottom:8px}
+  .search{flex:1 1 130px; min-width:120px; max-width:none}
+  .search input{height:40px; font-size:13px}
+  .kbd{display:none}
+  .search-clear{inset-inline-end:5px}
+  select{height:40px; font-size:12px; padding:0 26px 0 8px; max-width:104px}
+  html[dir="rtl"] select{padding:0 8px 0 26px}
+  .select-wrap svg{inset-inline-end:8px; width:12px; height:12px}
+  .btn-primary{height:40px; padding:0 13px; font-size:12.5px}
+  .btn-primary[data-act="random"]{width:40px; padding:0; justify-content:center; flex:0 0 auto}
+  .btn-primary[data-act="random"] .btn-label{display:none}
+  .chips{gap:6px; padding-bottom:9px}
+  .chip{height:31px; padding:0 10px; font-size:12px}
+  .chip .n{display:none}
+  .grid{grid-template-columns:1fr; gap:20px}
+  .card-title{font-size:14px; min-height:0}
+  .section-title{font-size:17px}
+  .watch-top{padding:12px 0 12px}
+  .watch-title{font-size:18px}
+  .watch-meta{font-size:12.5px; gap:10px}
+  .player{border-radius:var(--radius-sm)}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important; transition-duration:.001ms !important; scroll-behavior:auto !important}
+  .card:hover{transform:none}
+}
+
+input[type=search]::-webkit-search-cancel-button,input[type=search]::-webkit-search-decoration{-webkit-appearance:none;appearance:none}
+
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-top">
+      <a class="brand" href="#/" aria-label="فقه البرمجة TV — الرئيسية">
+        <img class="brand-logo" src="data:image/jpeg;base64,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1znnlSDV2vNQ66mopb/c5a19FCIIePADQOrsDkXO6l3UqOIsmNhcHEajbuQOIBAOhRERe15REREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREX/9k=" alt="لوجو قناة فقه البرمجة" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-name">فقه البرمجة</span>
+          <span class="brand-meta"><span class="brand-handle">@fikhul-barmaja</span><span class="dot">•</span><span>24.6 ألف مشترك</span></span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <a class="icon-btn" id="savedLink" href="#/saved" aria-label="شاهد لاحقًا">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg>
+          <span class="label-long">شاهد لاحقًا</span>
+          <span class="count" id="savedCount">0</span>
+        </a>
+        <button type="button" class="icon-btn" id="themeBtn" aria-pressed="false" aria-label="الوضع الفاتح" title="الوضع الفاتح">
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8z"/></svg>
+          <span class="theme-label label-long">فاتح</span>
+        </button>
+        <a class="icon-btn yt-btn" href="https://www.youtube.com/@fikhul-barmaja" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg>
+          <span class="label-long">القناة على يوتيوب</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="search" id="searchWrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+        <input id="searchInput" type="search" placeholder="ابحث في الفيديوهات…" aria-label="بحث في الفيديوهات" autocomplete="off" spellcheck="false">
+        <span class="kbd" aria-hidden="true">/</span>
+        <button type="button" class="search-clear" data-act="search-clear" aria-label="مسح البحث">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="select-wrap">
+        <select id="sortSelect" aria-label="ترتيب الفيديوهات">
+          <option value="newest">الأحدث</option>
+          <option value="views">الأكثر مشاهدة</option>
+          <option value="oldest">الأقدم</option>
+        </select>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </div>
+      <button type="button" class="btn-primary" data-act="random">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/></svg>
+        <span class="btn-label">فيديو عشوائي</span>
+      </button>
+    </div>
+
+    <div class="chips" role="group" aria-label="فلترة بالتاجات">
+      <button type="button" class="chip" data-tag="الكل" aria-pressed="true">الكل<span class="n">42</span></button>
+      <button type="button" class="chip" data-tag="أدوات" aria-pressed="false">أدوات<span class="n">42</span></button>
+      <button type="button" class="chip" data-tag="نماذج" aria-pressed="false">نماذج<span class="n">42</span></button>
+      <button type="button" class="chip" data-tag="بناء مشاريع" aria-pressed="false">بناء مشاريع<span class="n">42</span></button>
+      <button type="button" class="chip" data-tag="مهارات وإدارة" aria-pressed="false">مهارات وإدارة<span class="n">42</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap"></main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>الصفحة دي غير رسمية وقائمة على محتوى قناة فقه البرمجة، والفيديوهات ملك القناة ومستضافة على يوتيوب. الصور والفيديوهات بتحمّل من يوتيوب مباشرة.</p>
+    <p><a href="https://www.youtube.com/@fikhul-barmaja" target="_blank" rel="noopener">القناة على يوتيوب</a> · 42 فيديو · آخر تحديث للبيانات: 12 ديسمبر 2026</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript>
+  <div class="wrap noscript">
+    <p>السكريبت متوقف في المتصفح، فدي ليستة كل فيديوهات القناة على يوتيوب مباشرة:</p>
+    <ul>
+        <li><a href="https://www.youtube.com/watch?v=Vy7rjVy187w">بنيت 10 مشاريع مع نموذج آسترا الجديد وهذي تجربتي</a></li>
+        <li><a href="https://www.youtube.com/watch?v=G_yXhO1vwnE">الكل لازم يستخدم هذه الأداة - T3 Code</a></li>
+        <li><a href="https://www.youtube.com/watch?v=eNzl1kweFGE">صرفت 200,000,000 توكن حتى أعرف أي أفضل أداة للبناء مع الـAI</a></li>
+        <li><a href="https://www.youtube.com/watch?v=achZj0wrXt0">بنيت ٣٠ مشروع باستخدام فايبل الجديد وهذي تجربتي</a></li>
+        <li><a href="https://www.youtube.com/watch?v=1BUXPMQ9fsI">كيف أعمل مع الذكاء الاصطناعي (وكم أدفع شهرياً)</a></li>
+        <li><a href="https://www.youtube.com/watch?v=ZCY255N7Ta4">جربت T3 Code لأول مرة</a></li>
+        <li><a href="https://www.youtube.com/watch?v=QIoc9xRlJyc">هذه الأداة ضد كل مبادئي</a></li>
+        <li><a href="https://www.youtube.com/watch?v=wiOy7lEWnlE">أكثر أداة مفضّلة عندي - herdr</a></li>
+        <li><a href="https://www.youtube.com/watch?v=LUveu4VrUew">بنيت ٣٠ مشروع باستخدام GPT-6 Astra وهذي تجربتي</a></li>
+        <li><a href="https://www.youtube.com/watch?v=Jqhx77j_J0Y">أداة عجيبة من ديب سيك! - Deepseek Harness</a></li>
+        <li><a href="https://www.youtube.com/watch?v=-MO3HHPH0O8">كيف تبرمج بمساعدة الـAI من أي مكان؟</a></li>
+        <li><a href="https://www.youtube.com/watch?v=wDMx4nj4kxU">كيف يُستخدم الـAI في الشركات الكبرى؟ - Loop Engineering</a></li>
+        <li><a href="https://www.youtube.com/watch?v=19Z_uPL0PCM">الـMCP سلاح ذو حدّين، فاحذره.</a></li>
+        <li><a href="https://www.youtube.com/watch?v=O5eIAZWoDu8">تعلم بناء المشاريع في أوبن كود في 90 دقيقة فقط</a></li>
+        <li><a href="https://www.youtube.com/watch?v=LDP9bPgTijo">بنيت ٢٥ مشروع باستخدام K3 وهذي تجربتي</a></li>
+        <li><a href="https://www.youtube.com/watch?v=H03gPAZOrBg">المراحل التي لا غنى عنها في التعامل مع الـAI</a></li>
+        <li><a href="https://www.youtube.com/watch?v=dfrGwOqkvws">بنيت ٩ مشاريع مع كل نموذج صيني.. وهذه تجربتي</a></li>
+        <li><a href="https://www.youtube.com/watch?v=vhbGUwoCXB8">أداة أفضل من Claude Code ومن OpenCode</a></li>
+        <li><a href="https://www.youtube.com/watch?v=4geW_hyMjzg">بنيت 7 مشاريع باستخدام Kimi K2.7 وهذي تجربتي</a></li>
+        <li><a href="https://www.youtube.com/watch?v=eGvqchDAtYQ">بنيت ٢٠ مشروع باستخدام Fable وهذي تجربتي</a></li>
+        <li><a href="https://www.youtube.com/watch?v=rV3lSskDdfg">أداة جديدة غيّرت المعادلة - Pi Agent</a></li>
+        <li><a href="https://www.youtube.com/watch?v=EBHnLL7BpsQ">معرفة إدارة السياق واجب! - Context - أساسيات وأخطاء إدارة السياق</a></li>
+        <li><a href="https://www.youtube.com/watch?v=IUffLx8Sp0w">لا تضيع على نفسك هذه الميزة!</a></li>
+        <li><a href="https://www.youtube.com/watch?v=emhefswmWpU">ليش تركت OpenCode؟</a></li>
+        <li><a href="https://www.youtube.com/watch?v=x03vC4z4Gjc">الفيديو الوحيد الذي ستحتاجه لفهم ملف CLAUDE.md - أهم ملف في مشروعك</a></li>
+        <li><a href="https://www.youtube.com/watch?v=CefHyNtHUq0">ميزة يجب أن تتقنها فوراً - المهارات - Skills</a></li>
+        <li><a href="https://www.youtube.com/watch?v=aiBGHJ5veBE">لماذا تصاميم الـAI سيئة؟ حسّن تصاميم الـAI مع هذه الأداة</a></li>
+        <li><a href="https://www.youtube.com/watch?v=XzH5ITfPYRM">كيف تستخدم Claude Code باحتراف؟ Claude Agent SDK</a></li>
+        <li><a href="https://www.youtube.com/watch?v=pR4vxIm3s2E">هل يجب أن أتعلم البرمجة في عصر الـAI؟ - خارطة طريق</a></li>
+        <li><a href="https://www.youtube.com/watch?v=3v4WYbPZAKo">جلسة تطوير مشاريع بمساعدة الـAI</a></li>
+        <li><a href="https://www.youtube.com/watch?v=-BFmz_vWt54">النماذج المغلقة أم المفتوحة؟ أيهما أفضل للبرمجة؟</a></li>
+        <li><a href="https://www.youtube.com/watch?v=qCJ3hYBXgoA">5 أخطاء الكل يقع فيها أثناء استخدام الــAI</a></li>
+        <li><a href="https://www.youtube.com/watch?v=q8DkiJVixn0">من الفكرة إلى إطلاق المشروع - دورة بناء باستخدام OpenCode</a></li>
+        <li><a href="https://www.youtube.com/watch?v=k3-Z-z9XzYE">4 خطوات ستوفر عليك الكثير أثناء بناء تطبيقك مع الـAI</a></li>
+        <li><a href="https://www.youtube.com/watch?v=dgvttpjA5x8">٣ إضافات لا غنى عنها في البرمجة باستخدام الـAI</a></li>
+        <li><a href="https://www.youtube.com/watch?v=DV-IEfQOteA">ميزة جديدة في Claude Code - ميزة الفرق (Teams)</a></li>
+        <li><a href="https://www.youtube.com/watch?v=gP7iQnP2euc">إدارة الموكلين أسهل مما تتصور - طريقة الـOrchestrator-workers</a></li>
+        <li><a href="https://www.youtube.com/watch?v=qKXSV3PMJFI">أداة أفضل من Claude Code بمراحل - OpenCode</a></li>
+        <li><a href="https://www.youtube.com/watch?v=F2_mn5GXPIg">الدليل الشامل لاستخدام Claude Code من الصفر وإلى الاحتراف</a></li>
+        <li><a href="https://www.youtube.com/watch?v=HMZJvyXheAc">نصائح غريبة من مخترع Claude Code - كيف يستخدم هذه الأداة؟</a></li>
+        <li><a href="https://www.youtube.com/watch?v=rcKc8KrmMdw">تعلم الـPrompt Engineering في 10 دقائق فقط! - 2026</a></li>
+        <li><a href="https://www.youtube.com/watch?v=qD46cXT5SRc">ما الفرق بين الفايب كودينغ وبين البرمجة بمساعدة الـAI؟ كيف تختار بينهما؟</a></li>
+    </ul>
+    <p><a href="https://www.youtube.com/@fikhul-barmaja">القناة على يوتيوب</a></p>
+  </div>
+</noscript>
+
+<script>
+(function () {
+  'use strict';
+
+  var VIDEOS = [{"id": "Vy7rjVy187w", "title": "بنيت 10 مشاريع مع نموذج آسترا الجديد وهذي تجربتي", "views": 21865, "date": "2026-12-12", "dur": "14:20"}, {"id": "G_yXhO1vwnE", "title": "الكل لازم يستخدم هذه الأداة - T3 Code", "views": 32264, "date": "2026-12-09", "dur": "37:37"}, {"id": "eNzl1kweFGE", "title": "صرفت 200,000,000 توكن حتى أعرف أي أفضل أداة للبناء مع الـAI", "views": 16883, "date": "2026-11-26", "dur": "5:56"}, {"id": "achZj0wrXt0", "title": "بنيت ٣٠ مشروع باستخدام فايبل الجديد وهذي تجربتي", "views": 57638, "date": "2026-11-13", "dur": "16:25"}, {"id": "1BUXPMQ9fsI", "title": "كيف أعمل مع الذكاء الاصطناعي (وكم أدفع شهرياً)", "views": 52698, "date": "2026-11-04", "dur": "10:18"}, {"id": "ZCY255N7Ta4", "title": "جربت T3 Code لأول مرة", "views": 46111, "date": "2026-10-28", "dur": "24:28"}, {"id": "QIoc9xRlJyc", "title": "هذه الأداة ضد كل مبادئي", "views": 68287, "date": "2026-10-21", "dur": "27:59"}, {"id": "wiOy7lEWnlE", "title": "أكثر أداة مفضّلة عندي - herdr", "views": 49104, "date": "2026-09-19", "dur": "11:27"}, {"id": "LUveu4VrUew", "title": "بنيت ٣٠ مشروع باستخدام GPT-6 Astra وهذي تجربتي", "views": 85663, "date": "2026-09-10", "dur": "27:22"}, {"id": "Jqhx77j_J0Y", "title": "أداة عجيبة من ديب سيك! - Deepseek Harness", "views": 97928, "date": "2026-08-26", "dur": "10:48"}, {"id": "-MO3HHPH0O8", "title": "كيف تبرمج بمساعدة الـAI من أي مكان؟", "views": 14771, "date": "2026-08-21", "dur": "26:23"}, {"id": "wDMx4nj4kxU", "title": "كيف يُستخدم الـAI في الشركات الكبرى؟ - Loop Engineering", "views": 10818, "date": "2026-08-19", "dur": "9:32"}, {"id": "19Z_uPL0PCM", "title": "الـMCP سلاح ذو حدّين، فاحذره.", "views": 6923, "date": "2026-08-14", "dur": "11:36"}, {"id": "O5eIAZWoDu8", "title": "تعلم بناء المشاريع في أوبن كود في 90 دقيقة فقط", "views": 30832, "date": "2026-08-10", "dur": "1:28:50"}, {"id": "LDP9bPgTijo", "title": "بنيت ٢٥ مشروع باستخدام K3 وهذي تجربتي", "views": 40532, "date": "2026-07-27", "dur": "32:28"}, {"id": "H03gPAZOrBg", "title": "المراحل التي لا غنى عنها في التعامل مع الـAI", "views": 10059, "date": "2026-07-17", "dur": "18:31"}, {"id": "dfrGwOqkvws", "title": "بنيت ٩ مشاريع مع كل نموذج صيني.. وهذه تجربتي", "views": 25175, "date": "2026-07-10", "dur": "53:41"}, {"id": "vhbGUwoCXB8", "title": "أداة أفضل من Claude Code ومن OpenCode", "views": 19355, "date": "2026-06-23", "dur": "16:59"}, {"id": "4geW_hyMjzg", "title": "بنيت 7 مشاريع باستخدام Kimi K2.7 وهذي تجربتي", "views": 32603, "date": "2026-06-14", "dur": "15:00"}, {"id": "eGvqchDAtYQ", "title": "بنيت ٢٠ مشروع باستخدام Fable وهذي تجربتي", "views": 137977, "date": "2026-06-10", "dur": "28:28"}, {"id": "rV3lSskDdfg", "title": "أداة جديدة غيّرت المعادلة - Pi Agent", "views": 51782, "date": "2026-06-08", "dur": "14:22"}, {"id": "EBHnLL7BpsQ", "title": "معرفة إدارة السياق واجب! - Context - أساسيات وأخطاء إدارة السياق", "views": 7225, "date": "2026-06-03", "dur": "22:36"}, {"id": "IUffLx8Sp0w", "title": "لا تضيع على نفسك هذه الميزة!", "views": 8139, "date": "2026-05-25", "dur": "12:48"}, {"id": "emhefswmWpU", "title": "ليش تركت OpenCode؟", "views": 40724, "date": "2026-05-14", "dur": "12:29"}, {"id": "x03vC4z4Gjc", "title": "الفيديو الوحيد الذي ستحتاجه لفهم ملف CLAUDE.md - أهم ملف في مشروعك", "views": 12290, "date": "2026-05-09", "dur": "22:03"}, {"id": "CefHyNtHUq0", "title": "ميزة يجب أن تتقنها فوراً - المهارات - Skills", "views": 13156, "date": "2026-05-02", "dur": "16:25"}, {"id": "aiBGHJ5veBE", "title": "لماذا تصاميم الـAI سيئة؟ حسّن تصاميم الـAI مع هذه الأداة", "views": 10923, "date": "2026-04-20", "dur": "22:40"}, {"id": "XzH5ITfPYRM", "title": "كيف تستخدم Claude Code باحتراف؟ Claude Agent SDK", "views": 7006, "date": "2026-04-08", "dur": "15:44"}, {"id": "pR4vxIm3s2E", "title": "هل يجب أن أتعلم البرمجة في عصر الـAI؟ - خارطة طريق", "views": 7650, "date": "2026-04-05", "dur": "17:25"}, {"id": "3v4WYbPZAKo", "title": "جلسة تطوير مشاريع بمساعدة الـAI", "views": 12199, "date": "2026-03-30", "dur": "53:12"}, {"id": "-BFmz_vWt54", "title": "النماذج المغلقة أم المفتوحة؟ أيهما أفضل للبرمجة؟", "views": 26117, "date": "2026-03-13", "dur": "31:52"}, {"id": "qCJ3hYBXgoA", "title": "5 أخطاء الكل يقع فيها أثناء استخدام الــAI", "views": 11016, "date": "2026-03-11", "dur": "13:41"}, {"id": "q8DkiJVixn0", "title": "من الفكرة إلى إطلاق المشروع - دورة بناء باستخدام OpenCode", "views": 43936, "date": "2026-02-25", "dur": "56:04"}, {"id": "k3-Z-z9XzYE", "title": "4 خطوات ستوفر عليك الكثير أثناء بناء تطبيقك مع الـAI", "views": 23097, "date": "2026-02-15", "dur": "12:23"}, {"id": "dgvttpjA5x8", "title": "٣ إضافات لا غنى عنها في البرمجة باستخدام الـAI", "views": 41115, "date": "2026-02-09", "dur": "10:29"}, {"id": "DV-IEfQOteA", "title": "ميزة جديدة في Claude Code - ميزة الفرق (Teams)", "views": 6177, "date": "2026-02-06", "dur": "13:21"}, {"id": "gP7iQnP2euc", "title": "إدارة الموكلين أسهل مما تتصور - طريقة الـOrchestrator-workers", "views": 6409, "date": "2026-02-04", "dur": "13:22"}, {"id": "qKXSV3PMJFI", "title": "أداة أفضل من Claude Code بمراحل - OpenCode", "views": 62974, "date": "2026-01-30", "dur": "20:00"}, {"id": "F2_mn5GXPIg", "title": "الدليل الشامل لاستخدام Claude Code من الصفر وإلى الاحتراف", "views": 37549, "date": "2026-01-26", "dur": "59:38"}, {"id": "HMZJvyXheAc", "title": "نصائح غريبة من مخترع Claude Code - كيف يستخدم هذه الأداة؟", "views": 10829, "date": "2026-01-16", "dur": "14:04"}, {"id": "rcKc8KrmMdw", "title": "تعلم الـPrompt Engineering في 10 دقائق فقط! - 2026", "views": 5616, "date": "2026-01-11", "dur": "9:56"}, {"id": "qD46cXT5SRc", "title": "ما الفرق بين الفايب كودينغ وبين البرمجة بمساعدة الـAI؟ كيف تختار بينهما؟", "views": 7469, "date": "2026-01-07", "dur": "15:57"}];
+
+  var TAGS = [
+    { name: 'بناء مشاريع', keys: ['بنيت', 'مشروع', 'مشاريع', 'جلسة تطوير', 'دورة بناء', 'من الفكرة'] },
+    { name: 'أدوات', keys: ['T3 Code', 'OpenCode', 'أوبن كود', 'Claude Code', 'Pi Agent', 'herdr', 'Deepseek', 'Harness', 'MCP', 'أداة', 'SDK', 'إضافات'] },
+    { name: 'نماذج', keys: ['آسترا', 'Astra', 'GPT', 'Kimi', 'Fable', 'K3', 'النماذج', 'ديب سيك', 'صيني'] },
+    { name: 'مهارات وإدارة', keys: ['سياق', 'Context', 'CLAUDE.md', 'Skills', 'المهارات', 'Orchestrator', 'موكلين', 'Teams', 'أخطاء', 'Prompt', 'البرومبت', 'فايب', 'خارطة', 'المراحل', 'كيف أعمل', 'الشركات'] }
+  ];
+  var CHANNEL_URL = 'https://www.youtube.com/@fikhul-barmaja';
+  var WATCH_URL = 'https://www.youtube.com/watch?v=';
+  var KEY_THEME = 'fiqh.tv.theme';
+  var KEY_SAVED = 'fiqh.tv.saved';
+  var MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+
+  function esc(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function tagsFor(title) {
+    var t = title.toLowerCase();
+    var out = [];
+    for (var i = 0; i < TAGS.length && out.length < 2; i++) {
+      var keys = TAGS[i].keys, hit = false;
+      for (var j = 0; j < keys.length; j++) {
+        if (t.indexOf(keys[j].toLowerCase()) !== -1) { hit = true; break; }
+      }
+      if (hit) out.push(TAGS[i].name);
+    }
+    return out;
+  }
+  function trim1(n) { return (Math.round(n * 10) / 10).toFixed(1).replace(/\.0$/, ''); }
+  function fmtViews(n) {
+    if (n < 1000) return String(n);
+    if (n < 1000000) return trim1(n / 1000) + ' ألف';
+    return trim1(n / 1000000) + ' مليون';
+  }
+  function dayNumber(d) { return Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000); }
+  function fmtDate(iso) {
+    var p = iso.split('-');
+    var d = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+    var days = dayNumber(new Date()) - dayNumber(d);
+    if (days <= 0) return 'النهاردة';
+    if (days === 1) return 'من يوم';
+    if (days === 2) return 'من يومين';
+    if (days <= 10) return 'من ' + days + ' أيام';
+    if (days <= 13) return 'من ' + days + ' يوم';
+    if (days < 28) {
+      var w = Math.round(days / 7);
+      if (w <= 1) return 'من أسبوع';
+      if (w === 2) return 'من أسبوعين';
+      return 'من ' + w + ' أسابيع';
+    }
+    if (days < 45) return 'من شهر';
+    if (days <= 60) return 'من شهرين';
+    return MONTHS[d.getMonth()] + ' ' + d.getFullYear();
+  }
+  function byId(id) {
+    for (var i = 0; i < VIDEOS.length; i++) { if (VIDEOS[i].id === id) return VIDEOS[i]; }
+    return null;
+  }
+
+  var ITEMS = VIDEOS.map(function (v, i) {
+    return { id: v.id, title: v.title, views: v.views, date: v.date, dur: v.dur,
+      order: i, tags: tagsFor(v.title), ts: Date.parse(v.date + 'T00:00:00Z') };
+  });
+
+  var state = { q: '', tag: 'الكل', sort: 'newest', saved: [], route: { name: 'grid' } };
+
+  function readJSON(key, fallback) {
+    try { var raw = window.localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; }
+    catch (e) { return fallback; }
+  }
+  function writeJSON(key, val) {
+    try { window.localStorage.setItem(key, JSON.stringify(val)); return true; }
+    catch (e) { return false; }
+  }
+  function loadSaved() {
+    var list = readJSON(KEY_SAVED, []);
+    if (!Array.isArray(list)) list = [];
+    return list.filter(function (id) { return !!byId(id); });
+  }
+  function isSaved(id) { return state.saved.indexOf(id) !== -1; }
+
+  function applyTheme(name) {
+    var light = name === 'light';
+    document.documentElement.setAttribute('data-theme', light ? 'light' : 'dark');
+    var btn = document.getElementById('themeBtn');
+    if (btn) {
+      btn.setAttribute('aria-pressed', light ? 'true' : 'false');
+      btn.setAttribute('aria-label', light ? 'الوضع الغامق' : 'الوضع الفاتح');
+      btn.setAttribute('title', light ? 'الوضع الغامق' : 'الوضع الفاتح');
+      var label = btn.querySelector('.theme-label');
+      if (label) label.textContent = light ? 'غامق' : 'فاتح';
+      var sun = btn.querySelector('.i-sun'), moon = btn.querySelector('.i-moon');
+      if (sun && moon) { sun.style.display = light ? 'none' : ''; moon.style.display = light ? '' : 'none'; }
+    }
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', light ? '#f6f4ef' : '#0e1014');
+  }
+
+  function searchPool() {
+    var base = state.route.name === 'saved' ? ITEMS.filter(function (it) { return isSaved(it.id); }) : ITEMS;
+    var q = state.q.trim().toLowerCase();
+    if (!q) return base;
+    return base.filter(function (it) { return it.title.toLowerCase().indexOf(q) !== -1; });
+  }
+  function currentList() {
+    var base = searchPool();
+    if (state.tag !== 'الكل') base = base.filter(function (it) { return it.tags.indexOf(state.tag) !== -1; });
+    base = base.slice();
+    if (state.sort === 'views') base.sort(function (a, b) { return b.views - a.views || b.ts - a.ts; });
+    else if (state.sort === 'oldest') base.sort(function (a, b) { return a.ts - b.ts; });
+    else base.sort(function (a, b) { return b.ts - a.ts || a.order - b.order; });
+    return base;
+  }
+
+  function cardHTML(it) {
+    var tags = it.tags.map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('');
+    return '<a class="card" href="#/watch/' + it.id + '" data-id="' + it.id + '">' +
+      '<div class="thumb">' +
+        '<img src="https://i.ytimg.com/vi/' + it.id + '/hqdefault.jpg" alt="صورة مصغرة: ' + esc(it.title) + '" loading="lazy" width="480" height="270">' +
+        '<span class="dur">' + esc(it.dur) + '</span>' +
+        '<span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>' +
+      '</div>' +
+      '<div class="card-body">' +
+        '<h3 class="card-title">' + esc(it.title) + '</h3>' +
+        '<div class="card-meta"><span>' + fmtViews(it.views) + ' مشاهدة</span><span class="dot">•</span><span>' + fmtDate(it.date) + '</span></div>' +
+        (tags ? '<div class="card-tags">' + tags + '</div>' : '') +
+      '</div>' +
+    '</a>';
+  }
+
+  function emptyHTML(title, msg, action) {
+    return '<div class="empty">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>' +
+      '<h3>' + esc(title) + '</h3><p>' + esc(msg) + '</p>' + (action || '') +
+    '</div>';
+  }
+
+  function renderGrid() {
+    var list = currentList();
+    var main = document.getElementById('main');
+    var heading, sub, action = '';
+    if (state.route.name === 'saved') {
+      heading = 'شاهد لاحقًا';
+      sub = list.length + ' فيديو محفوظ';
+      if (state.saved.length) action = '<button type="button" class="btn-primary" data-act="clear-saved">مسح الكل</button>';
+    } else {
+      heading = 'كل الفيديوهات';
+      sub = list.length + ' من ' + ITEMS.length + ' فيديو';
+    }
+    var html = '<div class="section-head"><h1 class="section-title">' + esc(heading) + '</h1>' +
+      '<span class="section-sub">' + esc(sub) + '</span>' +
+      (action ? '<span style="margin-inline-start:auto">' + action + '</span>' : '') + '</div>';
+
+    if (!list.length) {
+      if (state.route.name === 'saved' && !state.saved.length) {
+        html += '<div class="grid">' + emptyHTML('مفيش حاجة محفوظة', 'اضغط «شاهد لاحقًا» على أي فيديو وهتلاقيه هنا.', '<a class="btn-primary" href="#/">اتفرج على الفيديوهات</a>') + '</div>';
+      } else {
+        html += '<div class="grid">' + emptyHTML('مفيش نتايج', 'مفيش فيديو بالاسم ده. جرّب كلمة تانية أو امسح البحث.', '<button type="button" class="btn-primary" data-act="reset">مسح البحث والفلتر</button>') + '</div>';
+      }
+    } else {
+      html += '<div class="grid">' + list.map(cardHTML).join('') + '</div>';
+    }
+    main.innerHTML = html;
+    syncToolbar();
+  }
+
+  function relatedFor(v) {
+    var scored = ITEMS.filter(function (it) { return it.id !== v.id; }).map(function (it) {
+      var shared = 0;
+      for (var i = 0; i < it.tags.length; i++) if (v.tags.indexOf(it.tags[i]) !== -1) shared++;
+      return { it: it, s: shared };
+    });
+    scored.sort(function (a, b) { return b.s - a.s || b.it.ts - a.it.ts; });
+    return scored.slice(0, 8).map(function (x) { return x.it; });
+  }
+
+  function renderWatch(id) {
+    var v = byId(id);
+    var main = document.getElementById('main');
+    if (!v) {
+      main.innerHTML = '<div class="grid">' + emptyHTML('الفيديو مش موجود', 'الرابط ده مش بيوصل لفيديو في القناة.', '<a class="btn-primary" href="#/">رجوع للفيديوهات</a>') + '</div>';
+      return;
+    }
+    var it = null;
+    for (var i = 0; i < ITEMS.length; i++) if (ITEMS[i].id === id) it = ITEMS[i];
+    var saved = isSaved(id);
+    var rel = relatedFor(it);
+    var tagLine = v.tags && v.tags.length ? '<span class="dot">•</span><span>' + v.tags.map(esc).join(' · ') + '</span>' : '';
+    main.innerHTML =
+      '<div class="watch">' +
+        '<div class="watch-top"><button type="button" class="back-btn" data-act="back">' +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>رجوع</button></div>' +
+        '<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/' + v.id + '?rel=0&amp;autoplay=1" title="' + esc(v.title) + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>' +
+        '<div class="watch-info">' +
+          '<h1 class="watch-title">' + esc(v.title) + '</h1>' +
+          '<div class="watch-meta"><span><b>' + fmtViews(v.views) + '</b> مشاهدة</span><span class="dot">•</span><span>' + fmtDate(v.date) + '</span><span class="dot">•</span><span>المدة <b>' + esc(v.dur) + '</b></span>' + tagLine + '</div>' +
+        '</div>' +
+        '<div class="watch-actions">' +
+          '<button type="button" class="btn-primary' + (saved ? ' is-on' : '') + '" data-act="toggle-save" data-id="' + v.id + '" aria-pressed="' + (saved ? 'true' : 'false') + '">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg>' +
+            '<span class="save-label">' + (saved ? 'محفوظ' : 'شاهد لاحقًا') + '</span></button>' +
+          '<button type="button" class="btn-primary" data-act="copy" data-id="' + v.id + '">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>نسخ اللينك</button>' +
+          '<a class="btn-primary" href="' + WATCH_URL + v.id + '" target="_blank" rel="noopener">' +
+            '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg>فتح على يوتيوب</a>' +
+          '<button type="button" class="btn-primary" data-act="back">رجوع</button>' +
+        '</div>' +
+        '<div class="related-head"><h2 class="section-title">فيديوهات تانية</h2></div>' +
+        '<div class="grid">' + rel.map(cardHTML).join('') + '</div>' +
+      '</div>';
+    syncToolbar();
+  }
+
+  function syncToolbar() {
+    var pool = searchPool();
+    var chips = document.querySelectorAll('.chip');
+    for (var i = 0; i < chips.length; i++) {
+      var name = chips[i].getAttribute('data-tag');
+      chips[i].setAttribute('aria-pressed', name === state.tag ? 'true' : 'false');
+      var n = chips[i].querySelector('.n');
+      if (n) {
+        var count = name === 'الكل' ? pool.length : pool.filter(function (it) { return it.tags.indexOf(name) !== -1; }).length;
+        n.textContent = count;
+      }
+    }
+    var input = document.getElementById('searchInput');
+    if (input && input.value !== state.q) input.value = state.q;
+    var wrap = document.getElementById('searchWrap');
+    if (wrap) wrap.classList.toggle('has-value', !!state.q);
+    var sort = document.getElementById('sortSelect');
+    if (sort) sort.value = state.sort;
+    var counter = document.getElementById('savedCount');
+    if (counter) counter.textContent = state.saved.length;
+    var savedLink = document.getElementById('savedLink');
+    if (savedLink) {
+      savedLink.setAttribute('aria-label', 'شاهد لاحقًا (' + state.saved.length + ')');
+      if (state.route.name === 'saved') savedLink.setAttribute('aria-current', 'page');
+      else savedLink.removeAttribute('aria-current');
+    }
+    document.title = state.route.name === 'saved' ? 'شاهد لاحقًا — فقه البرمجة TV' : 'فقه البرمجة TV';
+  }
+
+  var toastTimer = null;
+  function toast(msg) {
+    var el = document.getElementById('toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove('show'); }, 2200);
+  }
+
+  var internalNav = 0;
+
+  function parseHash(h) {
+    var watch = /^#\/watch\/([A-Za-z0-9_-]+)$/.exec(h);
+    if (watch) return { name: 'watch', id: watch[1] };
+    if (/^#\/saved$/.test(h)) return { name: 'saved' };
+    return { name: 'grid' };
+  }
+
+  function render() {
+    state.route = parseHash(location.hash);
+    if (state.route.name === 'watch') renderWatch(state.route.id);
+    else renderGrid();
+    window.scrollTo(0, 0);
+  }
+
+  function goBack() {
+    if (internalNav > 0) { internalNav--; history.back(); }
+    else if (location.hash && location.hash !== '#/') { location.hash = '#/'; }
+    else { window.scrollTo(0, 0); }
+  }
+
+  function toggleSave(id) {
+    var i = state.saved.indexOf(id);
+    if (i === -1) { state.saved.unshift(id); } else { state.saved.splice(i, 1); }
+    writeJSON(KEY_SAVED, state.saved);
+    toast(i === -1 ? 'اتضاف لشاهد لاحقًا' : 'اتشال من شاهد لاحقًا');
+    if (state.route.name === 'watch') {
+      var btn = document.querySelector('[data-act="toggle-save"]');
+      var on = isSaved(id);
+      if (btn) {
+        btn.classList.toggle('is-on', on);
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        var lab = btn.querySelector('.save-label');
+        if (lab) lab.textContent = on ? 'محفوظ' : 'شاهد لاحقًا';
+      }
+      syncToolbar();
+    } else {
+      renderGrid();
+    }
+  }
+
+  function copyLink(id) {
+    var url = location.origin + location.pathname + '#/watch/' + id;
+    function done(ok) { toast(ok ? 'اتنسخ لينك الصفحة' : 'اللينك: ' + url); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () { done(true); }, function () { legacyCopy(url, done); });
+    } else { legacyCopy(url, done); }
+  }
+  function legacyCopy(text, done) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      done(ok);
+    } catch (e) { done(false); }
+  }
+
+  function randomVideo() {
+    var list = currentList();
+    if (!list.length) { toast('مفيش نتايج تختار منها'); return; }
+    var pick = list[Math.floor(Math.random() * list.length)];
+    internalNav++;
+    location.hash = '#/watch/' + pick.id;
+  }
+
+  function clearSaved() {
+    state.saved = [];
+    writeJSON(KEY_SAVED, state.saved);
+    toast('اتمسح الكل');
+    render();
+  }
+
+  function resetFilters() {
+    state.q = '';
+    state.tag = 'الكل';
+    render();
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    state.saved = loadSaved();
+    var hdr = document.querySelector('.site-header');
+    function fitHeader() { if (hdr) document.documentElement.style.setProperty('--header-h', hdr.offsetHeight + 'px'); }
+    fitHeader();
+    window.addEventListener('resize', fitHeader);
+    window.addEventListener('load', fitHeader);
+    applyTheme(readJSON(KEY_THEME, 'dark'));
+
+    document.addEventListener('click', function (ev) {
+      var target = ev.target;
+      var el = target && target.closest ? target : null;
+      if (!el) return;
+
+      var card = el.closest('a.card');
+      if (card) { internalNav++; return; }
+
+      var actEl = el.closest('[data-act]');
+      if (actEl) {
+        var act = actEl.getAttribute('data-act');
+        if (act === 'toggle-save') { ev.preventDefault(); toggleSave(actEl.getAttribute('data-id')); return; }
+        if (act === 'copy') { ev.preventDefault(); copyLink(actEl.getAttribute('data-id')); return; }
+        if (act === 'random') { ev.preventDefault(); randomVideo(); return; }
+        if (act === 'clear-saved') { ev.preventDefault(); clearSaved(); return; }
+        if (act === 'reset') { ev.preventDefault(); resetFilters(); return; }
+        if (act === 'back') { ev.preventDefault(); goBack(); return; }
+        if (act === 'search-clear') { ev.preventDefault(); state.q = ''; render(); document.getElementById('searchInput').focus(); return; }
+      }
+
+      var chip = el.closest('.chip');
+      if (chip) { ev.preventDefault(); state.tag = chip.getAttribute('data-tag'); render(); return; }
+
+      var themeBtn = el.closest('#themeBtn');
+      if (themeBtn) {
+        var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+        applyTheme(next);
+        writeJSON(KEY_THEME, next);
+        return;
+      }
+
+      var savedLink = el.closest('#savedLink');
+      if (savedLink) { internalNav++; return; }
+    });
+
+    var searchInput = document.getElementById('searchInput');
+    if (searchInput) {
+      searchInput.addEventListener('input', function () {
+        state.q = searchInput.value;
+        if (state.route.name === 'watch') { internalNav++; location.hash = '#/'; }
+        else render();
+      });
+    }
+
+    var sortSelect = document.getElementById('sortSelect');
+    if (sortSelect) {
+      sortSelect.addEventListener('change', function () { state.sort = sortSelect.value; render(); });
+    }
+
+    document.addEventListener('keydown', function (ev) {
+      var tag = (ev.target && ev.target.tagName) || '';
+      var typing = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT';
+      if (ev.key === '/' && !typing) {
+        ev.preventDefault();
+        var s = document.getElementById('searchInput');
+        if (s) s.focus();
+        return;
+      }
+      if (ev.key === 'Escape' && typing) {
+        state.q = '';
+        render();
+        if (ev.target.blur) ev.target.blur();
+      }
+    });
+
+    window.addEventListener('hashchange', render);
+    render();
+  });
+})();
+
+</script>
+</body>
+</html>
